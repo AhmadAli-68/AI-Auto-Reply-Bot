@@ -3,7 +3,7 @@ from openai import OpenAI
 # pip install openai 
 # if you saved the key under a different environment variable name, you can do something like:
 client = OpenAI(
-  api_key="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",
+  api_key="your API key here",
 )
 
 command = '''
